@@ -1,0 +1,13 @@
+{
+  "name": "realbeans-testing",
+  "version": "1.0.0",
+  "description": "E2E testing for RealBeans Shopify storefront",
+  "main": "index.js",
+  "scripts": {
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run"
+  },
+  "devDependencies": {
+    "cypress": "^13.8.1"
+  }
+}
